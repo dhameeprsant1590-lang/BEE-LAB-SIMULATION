@@ -1,7 +1,11 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router-dom';
 import App from './app/App';
 import './styles.css';
 
-createRoot(document.getElementById('root')!).render(<React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>);
+const root = document.getElementById('root');
+
+if (!root) throw new Error('Could not find the application root element.');
+
+createRoot(root).render(<React.StrictMode><HashRouter><App /></HashRouter></React.StrictMode>);
