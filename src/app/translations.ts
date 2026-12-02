@@ -1,0 +1,5 @@
+export const translations = {
+  en:{dashboard:'Dashboard',theory:'Theory library',lab:'Simulation lab',solver:'Numerical solver',formulas:'Formula library',shortcuts:'Quick tricks',practice:'Practice',bookmarks:'Bookmarks',progress:'My progress',settings:'Settings',search:'Search topics, formulas, variables…',welcome:'Your electrical engineering studio',learn:'Learn concepts. Test circuits. Solve with confidence.',continue:'Continue learning',topics:'Learning modules',explore:'Explore the library',language:'Language'},
+  ne:{dashboard:'ड्यासबोर्ड',theory:'सिद्धान्त पुस्तकालय',lab:'सिमुलेसन प्रयोगशाला',solver:'संख्यात्मक समाधान',formulas:'सूत्र पुस्तकालय',shortcuts:'छरितो विधि',practice:'अभ्यास',bookmarks:'बुकमार्क',progress:'मेरो प्रगति',settings:'सेटिङ',search:'विषय, सूत्र वा चर खोज्नुहोस्…',welcome:'तपाईंको विद्युत् इन्जिनियरिङ स्टुडियो',learn:'अवधारणा सिक्नुहोस्। सर्किट परीक्षण गर्नुहोस्। आत्मविश्वासका साथ समाधान गर्नुहोस्।',continue:'सिकाइ जारी राख्नुहोस्',topics:'सिकाइका मोड्युल',explore:'पुस्तकालय हेर्नुहोस्',language:'भाषा'}
+} as const;
+export type Language = keyof typeof translations;
