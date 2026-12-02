@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Activity, Bookmark, Check, ChevronRight, CircleHelp, Compass, Languages, Lightbulb, Sigma, Sparkles } from 'lucide-react';
 import { topics } from '../data/topics';
+import { storage as localStorage } from './safeStorage';
 import { deltaToStar, solveCurrentDivider, solveOhmsLaw, solveTheveninLoad, solveVoltageDivider, starToDelta } from '../engines/numerical/solvers';
 import { Language } from './translations';
 

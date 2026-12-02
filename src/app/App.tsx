@@ -7,6 +7,7 @@ import { topics } from '../data/topics';
 import { lessonSections } from '../data/lessons';
 import { Language, translations } from './translations';
 import { Lab, Solver, Formulas, Shortcuts, Practice, Collection, SettingsPage, DeltaStarVisual } from './pages';
+import { storage as localStorage } from './safeStorage';
 
 const nav=[['/','dashboard',Home],['/theory','theory',BookOpen],['/lab','lab',Activity],['/solver','solver',Sigma],['/formulas','formulas',Atom],['/shortcuts','shortcuts',Lightbulb],['/practice','practice',Target],['/bookmarks','bookmarks',Bookmark],['/progress','progress',GraduationCap],['/settings','settings',Settings]] as const;
 export default function App(){
