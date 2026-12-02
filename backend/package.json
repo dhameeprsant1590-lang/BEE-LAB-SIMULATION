@@ -1,0 +1,6 @@
+{
+  "name": "bee-lab-private-ai-backend",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node src/server.mjs", "dev": "node --watch src/server.mjs", "test": "node --test" }
+}
